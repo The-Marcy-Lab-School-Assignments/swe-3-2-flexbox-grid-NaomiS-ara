@@ -46,3 +46,79 @@ footer {
 /* ================================ */
 /* Add your CSS below this line */
 /* ================================ */
+
+/* Header layout */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+/* Navigation links */
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Main layout */
+main {
+  padding: 1rem;
+}
+
+/* Section containing sidebar + products */
+.products-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Sidebar */
+.categories ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Product grid */
+.product-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+/* Product card */
+.product-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+}
+
+/* ===== Tablet ===== */
+@media (min-width: 768px) {
+  .products-layout {
+    flex-direction: row;
+  }
+
+  .categories {
+    flex: 1;
+  }
+
+  .product-grid {
+    flex: 3;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Desktop ===== */
+@media (min-width: 992px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
